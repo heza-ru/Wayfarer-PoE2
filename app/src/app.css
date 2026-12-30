@@ -1,0 +1,147 @@
+﻿/* Redistributable fallbacks. Fontin is not shipped: its license does not allow bundling it with an app. */
+
+/* The pictures in assets/ui are the game's own, at twice the size they are shown. */
+:root {
+  --black: #070706;
+  --slate: #161512;
+  --line: #3b352a;
+  --line-dim: #2a261f;
+  --gold: #c8aa6d;
+  --gold-bright: #f0dcae;
+  --text: #bdb5a4;
+  --bright: #ece4d3;
+  --muted: #938b7a;
+  --magic: #8888ff;
+  --rare: #ffff77;
+  --unique: #cf7038;
+  --gem: #1ba29b;
+  --good: #86c96c;
+  --bad: #ee6350;
+  --title: "Palatino Linotype", Palatino, "Book Antiqua", Georgia, serif;
+  --body: Georgia, "Palatino Linotype", "Book Antiqua", serif;
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+html, body, #app { height: 100%; margin: 0; }
+body {
+  background: var(--black);
+  color: var(--text);
+  font: 400 1rem/1.42 var(--body);
+  /* Some cuts of the font have no ffi */
+  font-variant-ligatures: no-common-ligatures;
+  font-synthesis: none;
+  overflow: hidden;
+  cursor: url("./assets/ui/cursor.png") 0 0, default;
+}
+h1, h2, h3 { font-family: var(--title); font-weight: 400; font-variant: small-caps; color: var(--gold-bright); margin: 0; line-height: 1.15; text-shadow: 0 1px 2px #000; }
+h2 { font-size: 1.25rem; }
+h3 { font-size: 1.12rem; }
+p { margin: 0; }
+b { color: var(--bright); }
+
+button, input, select, textarea { font: inherit; font-variant-ligatures: inherit; color: inherit; }
+button, select, summary, label, input[type="checkbox"], input[type="range"] { cursor: url("./assets/ui/cursor-hover.png") 0 0, pointer; }
+button {
+  min-height: 2.2rem;
+  padding: 0.2rem 0.35rem 0.25rem;
+  background: none;
+  border: solid transparent;
+  border-width: 0 16px;
+  border-image: url("./assets/ui/button.webp") 0 52 fill / 0 22px;
+  color: var(--bright);
+  font-family: var(--title);
+  font-variant: small-caps;
+  font-size: 1.05rem;
+  text-shadow: 0 1px 2px #000, 0 0 4px #000;
+}
+button:hover:not(:disabled) { color: #fff; border-image-source: url("./assets/ui/button-hover.webp"); }
+button:active:not(:disabled) { border-image-source: url("./assets/ui/button-down.webp"); }
+button:disabled { opacity: 0.5; cursor: inherit; }
+button.main { border-image-source: url("./assets/ui/main.webp"); color: #ffeccb; }
+button.main:hover:not(:disabled) { border-image-source: url("./assets/ui/main-hover.webp"); }
+button.main:active:not(:disabled) { border-image-source: url("./assets/ui/main-down.webp"); }
+button.quiet, button.link { border: 0; border-image: none; }
+button.quiet { padding: 0.2rem 0.6rem; color: var(--gold); }
+button.link { padding: 0; min-height: 0; text-align: left; font-family: inherit; font-size: inherit; color: inherit; text-shadow: none; }
+
+/* A line in a list, and a small choice in a group */
+button.entry, button.chip {
+  min-height: 0;
+  padding: 0.35rem 0.7rem;
+  background: linear-gradient(#211f1b, #151411);
+  border: 1px solid var(--line);
+  border-image: none;
+  box-shadow: inset 0 0 0 1px #0008;
+  text-align: left;
+}
+button.chip { font: 1rem var(--body); color: var(--text); }
+button.entry:hover:not(:disabled), button.chip:hover:not(:disabled) { background: url("./assets/ui/list-hover.webp") center / 100% 100%; border-color: #6e5f3f; }
+button.entry[aria-pressed="true"], button.chip[aria-pressed="true"] { background: url("./assets/ui/list-on.webp") center / 100% 100%; border-color: #000; color: #fff; }
+
+input, select, textarea {
+  min-width: 0;
+  padding: 0.35rem 0.65rem;
+  background: none;
+  border: 1px solid transparent;
+  border-image: url("./assets/ui/search.webp") 10 fill / 5px;
+  color: var(--bright);
+}
+select { appearance: none; padding-right: 2rem; background: url("./assets/ui/down.webp") right 0.5rem center / 20px auto no-repeat; }
+option { background: var(--slate); color: var(--bright); }
+input::placeholder, textarea::placeholder { color: var(--muted); }
+input[type="number"] { font-variant-numeric: tabular-nums; }
+input[type="checkbox"] { appearance: none; flex: none; width: 1.6rem; height: 1.6rem; padding: 0; border: 0; border-image: none; background: url("./assets/ui/check.webp") center / contain no-repeat; }
+input[type="checkbox"]:checked { background-image: url("./assets/ui/check-on.webp"); }
+input[type="range"] { appearance: none; height: 24px; padding: 0; border: 0; border-image: none; background: linear-gradient(#000, #1c1a16) center / 100% 7px no-repeat; }
+input[type="range"]::-webkit-slider-thumb { appearance: none; width: 33px; height: 21px; background: url("./assets/ui/slider.webp") center / 100% 100%; }
+:focus-visible { outline: 2px solid var(--gold-bright); outline-offset: 1px; }
+
+::-webkit-scrollbar { width: 16px; height: 16px; }
+::-webkit-scrollbar-track { background: url("./assets/ui/scroll-track.webp") center / 16px auto; }
+::-webkit-scrollbar-thumb { min-height: 48px; border: solid transparent; border-width: 12px 0; border-image: url("./assets/ui/scroll-thumb.webp") 52 0 fill / 12px 0; }
+::-webkit-scrollbar-corner { background: none; }
+
+summary { color: var(--gold); font-family: var(--title); font-size: 1.05rem; }
+table { width: 100%; border-collapse: collapse; }
+th { font: 400 1.05rem var(--title); color: var(--gold); text-align: left; }
+thead th { position: sticky; top: -2px; background: #11100e; }
+tbody tr:nth-child(odd) { background: #0006; }
+
+/* For screen readers only */
+.unseen { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.muted { color: var(--muted); }
+.good { color: var(--good); }
+.bad { color: var(--bad); }
+.mod { color: var(--magic); }
+.row { display: flex; gap: 0.6rem; align-items: center; }
+.wrap { flex-wrap: wrap; }
+.between { justify-content: space-between; }
+.grow { flex: 1; min-width: 0; }
+.stack { display: flex; flex-direction: column; gap: 0.7rem; }
+/* A screen: panels in a grid that fills the window, each scrolling by itself */
+.board { height: 100%; display: grid; gap: 0.6rem 1rem; padding: 0.3rem 1.2rem 1rem; grid-auto-rows: minmax(0, 1fr); }
+.board > * { min-width: 0; min-height: 0; }
+.column { display: flex; flex-direction: column; gap: 0.6rem; }
+/* Too small for that at this text size: one column, and the screen scrolls */
+@container screen (max-width: 62rem) or (max-height: 27rem) {
+  .board { grid-template-columns: minmax(0, 1fr) !important; grid-template-rows: none !important; grid-auto-rows: max-content; overflow: auto; }
+  .board > * { grid-area: auto !important; }
+}
+/* A framed slab inside a panel */
+.slab {
+  background: #0b0b0ad0 padding-box;
+  border: solid transparent;
+  border-width: 13px 8px 5px;
+  border-image: url("./assets/ui/frame-thin.webp") 52 50 12 60 / 21px 20px 5px 24px;
+  padding: 0.6rem 0.8rem 0.7rem;
+}
+/* Windows' contrast themes replace the colours, so the stone gives way to plain lines */
+@media (forced-colors: active) {
+  button, button.entry, button.chip, input, select, textarea { border: 1px solid; border-image: none; }
+  button[aria-pressed="true"], button[aria-current] { outline: 3px solid Highlight; outline-offset: -3px; }
+  input[type="checkbox"], input[type="range"] { appearance: auto; background: none; }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .fade { animation: fade 0.18s ease-out; }
+  @keyframes fade { from { opacity: 0; } }
+}

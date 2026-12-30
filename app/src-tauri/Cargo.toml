@@ -1,0 +1,27 @@
+[package]
+name = "wayfarer"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Wayfarer, a Path of Exile 2 build planner and guide on Path of Building's calculations."
+
+[features]
+# On in every normal build: the program carries the interface instead of asking a development server
+default = ["custom-protocol"]
+custom-protocol = ["tauri/custom-protocol"]
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+companion-core = { path = "../../crates/core" }
+tauri = { version = "2", features = [] }
+percent-encoding = "2"
+anyhow.workspace = true
+env_logger.workspace = true
+log.workspace = true
+mimalloc.workspace = true
+serde_json.workspace = true
+
+[lints]
+workspace = true

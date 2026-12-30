@@ -1,0 +1,13 @@
+[package]
+name = "poe2-builds"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "The user's saved Path of Building builds."
+
+[dependencies]
+anyhow.workspace = true
+serde_json.workspace = true
+
+[lints]
+workspace = true

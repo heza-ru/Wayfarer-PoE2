@@ -1,0 +1,14 @@
+[package]
+name = "poe2-filters"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Loot filters: reading, trying out, changing and saving them."
+
+[dependencies]
+anyhow.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+
+[lints]
+workspace = true

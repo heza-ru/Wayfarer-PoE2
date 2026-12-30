@@ -1,0 +1,16 @@
+[package]
+name = "poe2-online"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Public Path of Exile 2 services: currency prices, leagues, castles, the wiki and build links."
+
+[dependencies]
+reqwest = { version = "0.13", default-features = false, features = ["rustls-no-provider", "system-proxy", "gzip", "blocking"] }
+rustls = { version = "0.23", default-features = false, features = ["ring"] }
+anyhow.workspace = true
+log.workspace = true
+serde_json.workspace = true
+
+[lints]
+workspace = true

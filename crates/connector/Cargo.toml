@@ -1,0 +1,21 @@
+[package]
+name = "poe2-connector"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "MCP server that gives AI assistants Path of Exile 2 game data and builds calculated by Path of Building."
+
+[dependencies]
+poe2-online = { path = "../online" }
+poe2-builds = { path = "../builds" }
+poe2-account = { path = "../account" }
+pob-engine = { path = "../pob-engine" }
+anyhow.workspace = true
+clap.workspace = true
+dirs = "6"
+env_logger.workspace = true
+log.workspace = true
+serde_json.workspace = true
+
+[lints]
+workspace = true

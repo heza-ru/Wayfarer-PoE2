@@ -1,0 +1,44 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "productName": "Wayfarer",
+  "version": "1.0.1",
+  "identifier": "local.wayfarer-poe2",
+  "build": {
+    "beforeBuildCommand": "npm run check && npm run build",
+    "frontendDist": "../dist"
+  },
+  "app": {
+    "windows": [
+      {
+        "title": "Wayfarer",
+        "width": 1480,
+        "height": 920,
+        "minWidth": 900,
+        "minHeight": 600,
+        "center": true,
+        "theme": "Dark",
+        "backgroundColor": "#0a0806"
+      }
+    ],
+    "security": {
+      "csp": "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: http://poe.localhost https://web.poecdn.com; font-src 'self' data:; connect-src 'self' ipc: http://ipc.localhost http://poe.localhost; object-src 'none'; frame-src 'none'; base-uri 'self'; form-action 'none'"
+    }
+  },
+  "bundle": {
+    "active": true,
+    "targets": ["nsis"],
+    "shortDescription": "Path of Exile 2 build planner and guide",
+    "longDescription": "Wayfarer is a Path of Exile 2 build planner and first-time guide, built on Path of Building's calculations. This product isn't affiliated with or endorsed by Grinding Gear Games in any way.",
+    "resources": {
+      "../../dist/pob/": "pob/",
+      "../../dist/art/": "art/",
+      "../../dist/connector/poe2-connector.exe": "poe2-connector.exe",
+      "../../dist/poe2-connector.mcpb": "poe2-connector.mcpb",
+      "../../dist/connector/LICENSE-PathOfBuilding.md": "LICENSE-PathOfBuilding.md",
+      "../../dist/connector/LICENSE-PoB-Redux.txt": "LICENSE-PoB-Redux.txt",
+      "../../crates/filters/NEVERSINK-LICENSE.txt": "LICENSE-NeverSink-Filter.txt"
+    },
+    "icon": ["icons/32x32.png", "icons/128x128.png", "icons/128x128@2x.png", "icons/icon.ico"],
+    "windows": { "nsis": { "installMode": "currentUser" } }
+  }
+}
