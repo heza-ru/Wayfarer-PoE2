@@ -37,7 +37,7 @@
   let scenes = $state(localStorage.getItem("backgrounds") === "on");
   let naming = $state(false);
   let name = $state("");
-  let release = $state({ game: "1.0.1", note: "Checking GitHub for a newer release…", url: "https://github.com/heza-ru/wayfarer-poe2/releases", state: "checking" });
+  let release = $state({ game: "1.0.1", note: "Checking GitHub for a newer release…", url: "https://github.com/heza-ru/Wayfarer-PoE2/releases", state: "checking" });
 
   $effect(() => {
     document.documentElement.style.fontSize = `${size}px`;

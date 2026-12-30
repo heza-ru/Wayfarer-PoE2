@@ -71,7 +71,7 @@ impl Online {
 
     /// The newest Wayfarer release on GitHub, or none when the releases page is still empty
     pub fn wayfarer_release(&self) -> Result<Option<Value>> {
-        let url = "https://api.github.com/repos/heza-ru/wayfarer-poe2/releases/latest";
+        let url = "https://api.github.com/repos/heza-ru/Wayfarer-PoE2/releases/latest";
         let body = match self.text(url, Duration::from_secs(HOUR)) {
             Ok(body) => body,
             Err(e) if format!("{e:#}").contains("404") => return Ok(None),
@@ -79,7 +79,7 @@ impl Online {
         };
         let reply: Value = serde_json::from_str(&body).context("unexpected reply from GitHub")?;
         let version = reply["tag_name"].as_str().map(|tag| tag.trim_start_matches('v').to_string()).filter(|tag| !tag.is_empty()).context("GitHub did not name a version")?;
-        let page = reply["html_url"].as_str().unwrap_or("https://github.com/heza-ru/wayfarer-poe2/releases").to_string();
+        let page = reply["html_url"].as_str().unwrap_or("https://github.com/heza-ru/Wayfarer-PoE2/releases").to_string();
         Ok(Some(json!({ "version": version, "url": page, "published": reply["published_at"] })))
     }
 

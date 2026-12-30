@@ -6,8 +6,8 @@ It is for new players and for experienced players. Home explains the first steps
 
 Calculations come from Path of Building for Path of Exile 2. Wayfarer version 1.0.1 follows Path of Exile 2 version 1.0.1.
 
-Download and source: https://github.com/heza-ru/wayfarer-poe2
-Releases: https://github.com/heza-ru/wayfarer-poe2/releases
+Download and source: https://github.com/heza-ru/Wayfarer-PoE2
+Releases: https://github.com/heza-ru/Wayfarer-PoE2/releases
 
 Path of Building: https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2
 NeverSink's loot filter: https://github.com/NeverSinkDev/NeverSink-Filter-for-PoE2

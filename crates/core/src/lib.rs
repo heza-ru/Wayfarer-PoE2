@@ -170,7 +170,7 @@ impl Core {
                     "https://www.poe2wiki.net/",
                     "https://www.filterblade.xyz/",
                     "https://github.com/NeverSinkDev/",
-                    "https://github.com/heza-ru/wayfarer-poe2",
+                    "https://github.com/heza-ru/Wayfarer-PoE2",
                     "https://www.patreon.com/Neversink",
                 ];
                 if !SITES.iter().any(|site| url.starts_with(site)) {
@@ -187,7 +187,7 @@ impl Core {
     fn release(&self) -> Result<Value> {
         const GAME: &str = "1.0.1";
         let app = env!("CARGO_PKG_VERSION");
-        let releases = "https://github.com/heza-ru/wayfarer-poe2/releases";
+        let releases = "https://github.com/heza-ru/Wayfarer-PoE2/releases";
         match self.online.wayfarer_release() {
             Ok(Some(latest)) => {
                 let version = latest["version"].as_str().unwrap_or(app);
