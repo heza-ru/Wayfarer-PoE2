@@ -1,94 +1,115 @@
 <p align="center">
-  <img src="docs/logo.png" width="112" alt="Wayfarer" />
+  <img src="docs/logo.png" width="148" alt="Wayfarer occult sigil" />
 </p>
 
-<h1 align="center">Wayfarer</h1>
+# Wayfarer | Path of Exile 2 Build Planner
 
-<p align="center">
-  <strong>A Path of Exile 2 build planner for a first character and a finished one.</strong><br />
-  Home tells you the next screen. Path of Building still does the calculations.
-</p>
+Wayfarer is a free **Path of Exile 2 (PoE2) build planner for Windows**. Import a character or a Path of Building (PoB) code to check resistances, compare gear and plan your passive skill tree. Starting your first character? Pick a class and follow the guide from Home.
 
-<p align="center">
-  <img src="https://img.shields.io/github/v/release/heza-ru/Wayfarer-PoE2?style=flat-square&label=release&color=8a6a32" alt="Latest release" />
-  <img src="https://img.shields.io/badge/game-1.0.1-8a6a32?style=flat-square" alt="Path of Exile 2 1.0.1" />
-  <img src="https://img.shields.io/badge/Windows-10%2B-1f1a14?style=flat-square" alt="Windows" />
-  <img src="https://img.shields.io/badge/license-MIT-2f6f4e?style=flat-square" alt="MIT license" />
-</p>
+**[Download for Windows x64](https://github.com/heza-ru/Wayfarer-PoE2/releases/latest)** · [Quick start](#quick-start) · [Screenshots](#screenshots) · [MCP server](#poe2-mcp-server) · [Build from source](#build-from-source)
 
-<p align="center">
-  <a href="https://github.com/heza-ru/Wayfarer-PoE2/releases/latest"><img src="https://img.shields.io/badge/Download-1.0.1-8a6a32?style=for-the-badge" alt="Download" /></a>
-  <a href="https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2"><img src="https://img.shields.io/badge/Path%20of%20Building-source-1f1a14?style=for-the-badge" alt="Path of Building" /></a>
-  <a href="CREDITS.md"><img src="https://img.shields.io/badge/Credits-1f1a14?style=for-the-badge" alt="Credits" /></a>
-</p>
+![The Character screen with equipment slots and character stats](docs/screenshots/character.png)
 
-<p align="center">
-  <sub>This product isn't affiliated with or endorsed by Grinding Gear Games in any way.</sub>
-</p>
+## Quick start
 
-<p align="center">
-  <img src="docs/screenshots/home.png" width="920" alt="Wayfarer Home, with the first steps, a class to start, and the current league" />
-</p>
+Download the installer ending in `x64-setup.exe` from [Releases](https://github.com/heza-ru/Wayfarer-PoE2/releases/latest) and run it on Windows 10 or later. The separate `.mcpb` file is an optional Claude Desktop connector.
 
-Wayfarer follows **Path of Exile 2 1.0.1**. The app version uses that same number. When the game patches, the next release takes the new game version. The footer shows the version this copy follows, and whether GitHub has a newer release. The latest release can still be used after a patch. Some details may then be behind the live game.
+Open **Home** and choose a starting point.
 
-## Install
+| What you have | Where to start |
+| --- | --- |
+| A character in the game | Select **Sign in**, finish signing in at pathofexile.com and choose your character. |
+| A build from a guide | Paste the shared link or Path of Building code and select **Open**. |
+| A class you want to try | Pick a class and select **Begin**. You can plan without signing in. |
 
-1. Open the [latest release](https://github.com/heza-ru/Wayfarer-PoE2/releases/latest).
-2. Download the Windows installer.
-3. Start Wayfarer. Home is the first screen.
+Start with **Character**. Check for low resistances, empty gear slots and gems you can no longer use. Changes you make in the planner leave your in-game character untouched.
 
-Nothing on that screen changes the game. Sign in and load a character, start an empty plan for a class, or paste a shared build.
+### How do I import a Path of Building build?
 
-## What changed from Path of Building
+On **Home**, paste a PoE2 share code or a build link and select **Open**. For Maxroll, use the `maxroll.gg/poe2/pob/…` link from the planner. A written guide URL will not load.
 
-Path of Building remains the calculator. Wayfarer is a different window around it.
+Wayfarer also recognizes build links from `pobb.in`, `poe.ninja`, `poe2.ninja`, `pob.codes`, `poe2db.tw`, `pastebin.com` and `rentry.co`. If the link fails, paste the original PoB code directly. See [supported URL formats](crates/online/src/links.rs).
 
-| | Path of Building | Wayfarer |
-|---|---|---|
-| First screen | A list of builds | A short guide, the current league, and a class to start |
-| After a load | The full planner | Character names the first problem in plain words |
-| Passives | Allocate and compare | Suggests the next points. Undo takes a change back |
-| Finding a thing | Separate search boxes | Ctrl K finds a gem, item, passive, or rule |
-| Loot | Not the focus of the planner | NeverSink's filter, with a link to FilterBlade |
-| Prices | Trade search for an item | Market reads the current league |
-| An AI app | Not built in | Ask an AI can read the open build. A connector can share the same game data |
+### How do I compare gear in PoE2?
 
-The original planner stays at [PathOfBuildingCommunity/PathOfBuilding-PoE2](https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2). Use it for the calculation screens that still live only there.
+A pair of boots might give you more movement speed but cost you cold resistance. Check the tradeoff before you swap.
 
-## First visit
+1. Hover over the boots in Path of Exile 2 and press <kbd>Ctrl</kbd> + <kbd>C</kbd>.
+2. In **Character**, select the boots slot and expand **Try another item**.
+3. Paste the item text and select **Compare**. Review the stat changes and any requirements you fall short of.
+4. Select **Equip** to try the boots in your plan.
 
-1. Bring something in. Sign in, start a class, or paste a shared build.
-2. Fix the character. Resistances, empty gear, and gems that no longer fit are listed first.
-3. Skills and passives. See the links, then take the next points.
-4. Loot and prices. A filter hides junk. The market shows what things sell for.
-5. Look it up. Search, or Ask an AI, can read the open build.
+### Passive skills, support gems, loot filters and prices
 
-Hide those steps once the screens are familiar. A new character starts from one of the ten classes in the game. Marauder and Templar are not in the game yet. There is no single best build in the app. Open a shared build, then read Character before you follow it.
+| Question | What to try |
+| --- | --- |
+| Which nodes are worth the trip? | In **Passives**, select **Find the best passives**. Compare the gain per point including the points spent getting there. |
+| Could a different support help? | Check your links in **Skills**, then use **Upgrades** to compare support swaps, gear and unique jewels. |
+| How do I hide unwanted drops? | Open **Loot** for NeverSink’s filter and the link to FilterBlade. |
+| What is my currency worth? | Check **Market** for prices in the current league. |
+
+Press <kbd>Ctrl</kbd> + <kbd>K</kbd> to search for a gem, item, passive or rule.
+
+## Screenshots
+
+| [Home](docs/screenshots/home.png) | [Passives](docs/screenshots/passives.png) |
+| --- | --- |
+| ![Start a build or load a character](docs/screenshots/home.png) | ![Explore the passive tree](docs/screenshots/passives.png) |
+| **[Skills](docs/screenshots/skills.png)** | **[Loot](docs/screenshots/loot.png)** |
+| ![Review skills and supports](docs/screenshots/skills.png) | ![Configure a loot filter](docs/screenshots/loot.png) |
+
+## Game version and Path of Building compatibility
+
+Wayfarer **1.0.1** targets **Path of Exile 2 1.0.1**. The footer shows the game version your copy follows and flags newer releases. After a game patch, calculations and recommendations may lag behind the live game.
+
+The Windows installer includes the calculation engine. You can use Wayfarer without installing Path of Building separately. Wayfarer uses [Path of Building’s PoE2 engine](https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2) for calculations. Some detailed calculation views are available only in the original planner.
+
+## PoE2 MCP server
+
+Wayfarer includes a local **Model Context Protocol (MCP) server** for Path of Exile 2. It lets an assistant inspect a saved build, look up game data and test changes with Path of Building calculations.
+
+- **Claude Desktop** · Open **Ask an AI** and select **Add to Claude Desktop**.
+- **Cursor, Claude Code or Codex** · Use the matching copy button under **Connect an AI app** and apply the configuration in your client.
+- **Web chat** · Review **What is copied**, then select **Copy question and build**. This shares a snapshot with the chat when you paste it.
+
+Here’s a question to try with a connected assistant.
+
+> Check my Witch’s build for unmet gem requirements. Which passive would give me the most life within four points? Include travel costs and list missing quest rewards separately.
+
+The connector tests changes in memory by default. It can read saved builds and, after sign-in, load account characters. Connect only clients you trust.
+
+[Setup and example tool calls](docs/mcp.md) · [Agent documentation index](llms.txt) · [Coding agent guide](AGENTS.md)
 
 ## Build from source
 
-Wayfarer is a Rust workspace and a Svelte window. Calculations stay in Path of Building's Lua, run by LuaJIT.
+The desktop app uses Svelte and Tauri. The Rust workspace runs Path of Building’s Lua calculations through LuaJIT.
 
-The public tree is the app. A full installer also needs a checkout of Path of Building for Path of Exile 2, the interface art copied from the game, and the connector build. From this folder:
+For a Windows build, install Git, Node.js with npm, Python, and the [Tauri Windows prerequisites](https://v2.tauri.app/start/prerequisites/) including Rust and the C++ build tools.
+
+Clone both repositories side by side. The art script reads `PathOfBuilding-PoE2/src/Export/spec.lua` from the sibling checkout.
 
 ```powershell
-scripts\package_connector.ps1
-scripts\package_app.ps1
+git clone https://github.com/heza-ru/Wayfarer-PoE2.git
+git clone https://github.com/heza-ru/PathOfBuilding-PoE2.git
+cd Wayfarer-PoE2
+npm ci --prefix app
 ```
 
-The installer is written under the Cargo target folder, in `release\bundle\nsis`.
+The installer also needs a local Path of Exile 2 installation and a wallpaper ZIP. The ZIP must contain the eight loading screens listed in [the art script](scripts/game_art.py) under `3840x2160/`, including `3840x2160_ACT1_LoadingScreen.png`. Replace both example paths below with your own.
 
-## Credits
+```powershell
+python -m pip install pillow pyooz
+python .\scripts\game_art.py "D:\Games\Path of Exile 2" "D:\Art\wallpapers.zip"
+.\scripts\package_connector.ps1
+.\scripts\package_app.ps1
+```
 
-- [Path of Building for Path of Exile 2](https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2), Path of Building Community, copyright (c) 2016 David Gowor. MIT.
-- Path of Building Redux, copyright (c) 2026 Judd. MIT.
-- [NeverSink's Path of Exile 2 filter](https://github.com/NeverSinkDev/NeverSink-Filter-for-PoE2), copyright (c) 2026 NeverSink. MIT.
-- Class notes from the [Path of Exile 2 Wiki](https://www.poe2wiki.net/wiki/Character_class), CC BY-NC-SA 3.0.
-- Path of Exile 2 and its art belong to Grinding Gear Games.
+Build the connector first because the desktop installer bundles it. The installer lands in `release\bundle\nsis\` under the Cargo target directory.
 
-The longer list is in [CREDITS.md](CREDITS.md). A fork of Path of Building is kept at [heza-ru/PathOfBuilding-PoE2](https://github.com/heza-ru/PathOfBuilding-PoE2).
+## Credits and license
 
-## License
+Wayfarer’s code is [MIT licensed](LICENSE). Path of Exile 2 art and game data belong to Grinding Gear Games and are excluded from that license.
 
-Wayfarer's own code is MIT. See [LICENSE](LICENSE). Game art and data are outside that license.
+See [CREDITS.md](CREDITS.md) for attribution and license details for Path of Building, Path of Building Redux, NeverSink’s filter and the Path of Exile 2 Wiki.
+
+This product isn't affiliated with or endorsed by Grinding Gear Games in any way.
