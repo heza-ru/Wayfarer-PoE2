@@ -2,13 +2,30 @@
   <img src="docs/logo.png" width="148" alt="Wayfarer occult sigil" />
 </p>
 
-# Wayfarer | Path of Exile 2 Build Planner
+<h1 align="center">Wayfarer | Path of Exile 2 Build Planner</h1>
 
-Wayfarer is a free **Path of Exile 2 (PoE2) build planner for Windows**. Import a character or a Path of Building (PoB) code to check resistances, compare gear and plan your passive skill tree. Starting your first character? Pick a class and follow the guide from Home.
+<p align="center">
+  Wayfarer is a free <strong>Path of Exile 2 (PoE2) build planner for Windows</strong>. Import a character or a Path of Building (PoB) code to check resistances, compare gear and plan your passive skill tree. Starting your first character? Pick a class and follow the guide from Home.
+</p>
 
-**[Download for Windows x64](https://github.com/heza-ru/Wayfarer-PoE2/releases/latest)** · [Quick start](#quick-start) · [Screenshots](#screenshots) · [MCP server](#poe2-mcp-server) · [Build from source](#build-from-source)
+<p align="center">
+  <img src="https://img.shields.io/github/v/release/heza-ru/Wayfarer-PoE2?style=flat-square&label=release&color=8a1e1e" alt="Latest release" />
+  <img src="https://img.shields.io/badge/game-1.0.1-8a1e1e?style=flat-square" alt="Path of Exile 2 1.0.1" />
+  <img src="https://img.shields.io/badge/Windows-10%2B-1f1a14?style=flat-square" alt="Windows" />
+  <img src="https://img.shields.io/badge/license-MIT-2f6f4e?style=flat-square" alt="MIT license" />
+</p>
 
-![The Character screen with equipment slots and character stats](docs/screenshots/character.png)
+<p align="center">
+  <a href="https://github.com/heza-ru/Wayfarer-PoE2/releases/latest"><img src="https://img.shields.io/badge/Download%20for%20Windows%20x64-8a1e1e?style=for-the-badge" alt="Download for Windows x64" /></a>
+  <a href="#quick-start"><img src="https://img.shields.io/badge/Quick%20start-1f1a14?style=for-the-badge" alt="Quick start" /></a>
+  <a href="#screenshots"><img src="https://img.shields.io/badge/Screenshots-1f1a14?style=for-the-badge" alt="Screenshots" /></a>
+  <a href="#poe2-mcp-server"><img src="https://img.shields.io/badge/MCP%20server-1f1a14?style=for-the-badge" alt="MCP server" /></a>
+  <a href="#build-from-source"><img src="https://img.shields.io/badge/Build%20from%20source-1f1a14?style=for-the-badge" alt="Build from source" /></a>
+</p>
+
+<p align="center">
+  <img src="docs/screenshots/character.png" width="920" alt="The Character screen with equipment slots and character stats" />
+</p>
 
 ## Quick start
 
